@@ -1,7 +1,6 @@
 # 👋 سلام! من توحیدم
 # Hi, I'm Tohid
 
-🇮🇷 از ارومیه | علاقه‌مند به هوش مصنوعی، ربات‌های تلگرامی و ساخت ابزارهای کاربردی
 
 🇮🇷 From Urmia, Iran | Interested in AI, Telegram bots, and building useful tools
 
