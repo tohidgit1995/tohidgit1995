@@ -1,9 +1,6 @@
 # 👋 سلام! من توحیدم
 # Hi, I'm Tohid
 
-
-🇮🇷 From Urmia, Iran | Interested in AI, Telegram bots, and building useful tools
-
 New to coding, but full of fresh and powerful ideas 🚀 | Telegram: @tohid_m_i
 
 ## 🚀 پروژه‌های من — My Projects
